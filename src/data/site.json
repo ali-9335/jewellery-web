@@ -1,0 +1,112 @@
+{
+  "name": "Aabharan Fine Jewellery",
+  "shortName": "Aabharan",
+  "tagline": "Heirlooms, Handcrafted",
+  "description": "Aabharan Fine Jewellery is a heritage atelier crafting hallmarked gold, certified diamond and bridal jewellery — timeless, handcrafted pieces designed to be treasured for generations.",
+  "url": "https://www.aabharanjewellery.in",
+  "ogImage": "/og-image.jpg",
+  "contact": {
+    "phoneDisplay": "+91 98765 43210",
+    "phoneHref": "+919876543210",
+    "whatsapp": "919876543210",
+    "whatsappMessage": "Namaste Aabharan! I'd love to know more about your jewellery collections.",
+    "email": "care@aabharanjewellery.in"
+  },
+  "whatsappMessages": {
+    "appointment": "Namaste Aabharan! I'd like to book a private viewing appointment at your boutique. Please share available slots.",
+    "bridal": "Namaste Aabharan! I'm planning my bridal jewellery and would love a consultation. Could you guide me?",
+    "bespoke": "Namaste Aabharan! I have a custom / bespoke jewellery design in mind. How do we begin?",
+    "enquiry": "Namaste Aabharan! I have an enquiry about a piece:",
+    "catalogue": "Namaste Aabharan! Could you share your latest catalogue and pricing for a collection I love?"
+  },
+  "address": {
+    "line1": "Heritage Bazaar, Sarafa Lane",
+    "line2": "Sitabuldi",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "postalCode": "440012",
+    "country": "India",
+    "geo": {
+      "latitude": 40.785091,
+      "longitude": -73.968285
+    },
+    "mapEmbedSrc": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.395151593683!2d-73.97124878459615!3d40.78509127932456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2588c3bac389d%3A0x9f709525b6a0fa22!2sCentral%20Park!5e0!3m2!1sen!2sus!4v1696460000000!5m2!1sen!2sus",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=40.785091,-73.968285"
+  },
+  "hours": [
+    {
+      "day": "Monday – Saturday",
+      "time": "11:00 AM – 8:30 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "11:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Private Viewings",
+      "time": "By appointment"
+    }
+  ],
+  "openingHoursSpec": [
+    {
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "11:00",
+      "closes": "20:30"
+    },
+    {
+      "days": [
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "18:00"
+    }
+  ],
+  "social": {
+    "instagram": "https://instagram.com",
+    "facebook": "https://facebook.com",
+    "pinterest": "https://pinterest.com",
+    "youtube": "https://youtube.com"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Collections",
+      "href": "/collections"
+    },
+    {
+      "label": "Bespoke",
+      "href": "/bespoke"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "meta": {
+    "foundedYear": 1992,
+    "designs": "5,000+",
+    "artisans": 40,
+    "hallmark": "BIS Hallmarked",
+    "certification": "IGI / GIA Certified Diamonds",
+    "rating": 4.9,
+    "reviewCount": 1120
+  }
+}

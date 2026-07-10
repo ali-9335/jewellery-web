@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * ────────────────────────────────────────────────────────────────
+ * DESIGN TOKENS — Aabharan Fine Jewellery
+ * An editorial luxury identity: porcelain ivory, deep emerald and
+ * antique gold. Rebrand the whole template by editing these values.
+ * ────────────────────────────────────────────────────────────────
+ */
+@layer base {
+  :root {
+    /* Surfaces — warm porcelain ivory */
+    --background: 40 33% 97.5%;
+    --foreground: 162 18% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 162 18% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 162 18% 13%;
+
+    /* Brand — deep emerald (buttons, links, headings on light) */
+    --primary: 158 44% 20%;
+    --primary-foreground: 40 33% 97%;
+
+    /* Antique gold accent (hairlines, motifs, metallic text) */
+    --accent: 34 46% 54%;
+    --accent-foreground: 162 22% 12%;
+    --gold: 34 50% 50%;
+
+    /* Soft sand neutral support */
+    --secondary: 36 26% 92%;
+    --secondary-foreground: 162 18% 18%;
+
+    --muted: 36 24% 93%;
+    --muted-foreground: 160 8% 40%;
+
+    /* System */
+    --destructive: 0 60% 42%;
+    --destructive-foreground: 40 33% 97%;
+
+    --border: 34 22% 86%;
+    --input: 34 22% 84%;
+    --ring: 158 44% 20%;
+
+    --radius: 0.25rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "liga" 1, "calt" 1;
+    text-rendering: optimizeLegibility;
+    width: 100%;
+    overflow-x: hidden;
+
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+    font-weight: 500;
+    text-wrap: balance;
+    line-height: 1.04;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  ::selection {
+    @apply bg-primary text-primary-foreground;
+  }
+}
+
+@layer components {
+  /* Letter-spaced uppercase label used above headings */
+  .overline {
+    @apply inline-flex items-center gap-3 font-sans text-[0.7rem] font-medium uppercase tracking-luxe text-accent;
+  }
+
+  /* Thin gold hairline */
+  .hairline {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-gold/50 to-transparent;
+  }
+
+  /* Subtle paper texture for ivory sections */
+  .bg-paper {
+    background-image: radial-gradient(
+      hsl(var(--foreground) / 0.03) 1px,
+      transparent 1px
+    );
+    background-size: 22px 22px;
+  }
+
+  /* Animated metallic gold text */
+  .text-gold-sheen {
+    background: linear-gradient(
+      100deg,
+      hsl(var(--gold)) 20%,
+      hsl(45 70% 72%) 40%,
+      hsl(var(--gold)) 60%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    @apply animate-shimmer;
+  }
+}
+
+@layer utilities {
+  .measure {
+    max-width: 62ch;
+  }
+
+  /* Cathedral arch used on boutique imagery — a signature jewellery motif */
+  .arch {
+    border-radius: 50% 50% var(--radius) var(--radius) / 36% 36% var(--radius) var(--radius);
+  }
+}

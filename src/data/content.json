@@ -1,0 +1,303 @@
+{
+  "collections": [
+    {
+      "id": "bridal",
+      "name": "Bridal",
+      "description": "Show-stopping bridal sets — necklaces, maang tikkas and chooda — crafted to make your once-in-a-lifetime day unforgettable.",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=72",
+      "meta": "Complete sets"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "description": "Timeless 22K BIS-hallmarked gold — chains, bangles and temple-inspired pieces with transparent, day-rate pricing.",
+      "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1200&q=72",
+      "meta": "22K Hallmarked"
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "description": "IGI & GIA certified solitaires and diamond sets — brilliant, ethically sourced stones set by master craftsmen.",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1200&q=72",
+      "meta": "Certified stones"
+    },
+    {
+      "id": "polki",
+      "name": "Polki & Kundan",
+      "description": "The royal art of uncut diamonds and Kundan — heritage craftsmanship that carries centuries of Indian artistry.",
+      "image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1200&q=72",
+      "meta": "Heritage craft"
+    },
+    {
+      "id": "gemstone",
+      "name": "Gemstones",
+      "description": "Emeralds, rubies and sapphires — vivid, hand-selected gemstones set in gold and platinum for a pop of colour.",
+      "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1200&q=72",
+      "meta": "Coloured stones"
+    },
+    {
+      "id": "daily",
+      "name": "Everyday Elegance",
+      "description": "Lightweight, modern pieces designed to move with you — understated luxury for work, gifting and every day.",
+      "image": "https://images.unsplash.com/photo-1599459183200-59c7687a0275?auto=format&fit=crop&w=1200&q=72",
+      "meta": "Modern & light"
+    }
+  ],
+  "craftsmanship": [
+    {
+      "icon": "BadgeCheck",
+      "title": "BIS Hallmarked Gold",
+      "description": "Every gram is certified for purity. What you see is exactly what you pay for — no compromises, ever."
+    },
+    {
+      "icon": "Gem",
+      "title": "Certified Diamonds",
+      "description": "Each diamond arrives with an IGI or GIA certificate detailing its cut, clarity, colour and carat."
+    },
+    {
+      "icon": "Hammer",
+      "title": "Handcrafted by Masters",
+      "description": "Forty master artisans bring decades of skill to every piece — finished entirely by hand."
+    },
+    {
+      "icon": "RefreshCw",
+      "title": "Lifetime Exchange",
+      "description": "Transparent buyback and lifetime exchange on all jewellery — your investment is always protected."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is your gold BIS hallmarked and your diamond certified?",
+      "answer": "Always. Every gold piece carries the BIS hallmark certifying its purity, and every diamond comes with an IGI or GIA certificate. You'll receive full documentation with your purchase."
+    },
+    {
+      "question": "Do you offer exchange and buyback?",
+      "answer": "Yes. We offer transparent lifetime exchange and buyback on all our jewellery at fair, day-rate pricing. Bring your original invoice and certificate and our team will take care of the rest."
+    },
+    {
+      "question": "Can you create a custom or bespoke design?",
+      "answer": "Absolutely — it's one of the things we love most. Share your idea (in-store or on WhatsApp) and our designers will create sketches and a 3D render before our artisans handcraft it. Bespoke pieces typically take 3–5 weeks."
+    },
+    {
+      "question": "How is your pricing calculated?",
+      "answer": "Gold is billed at the live day rate plus transparent making charges — no hidden costs. Diamond and gemstone pricing is based on the certified 4Cs and carat weight. We'll always show you the full break-up."
+    },
+    {
+      "question": "Can I book a private appointment?",
+      "answer": "Yes. We offer private viewing appointments for bridal, high-value and bespoke consultations so you can browse in comfort. Message us on WhatsApp to reserve a slot."
+    },
+    {
+      "question": "Do you provide jewellery care and restoration?",
+      "answer": "We offer complimentary cleaning and polishing for our pieces, plus expert restoration of older or inherited jewellery. We'll make your treasures shine like new."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=72",
+      "alt": "Model wearing a bridal jewellery set",
+      "span": "lg:row-span-2",
+      "category": "Bridal"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=72",
+      "alt": "Certified diamond solitaire ring",
+      "category": "Diamond"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=72",
+      "alt": "Handcrafted gold necklace",
+      "category": "Gold"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=72",
+      "alt": "Diamond engagement ring close-up",
+      "span": "lg:col-span-2",
+      "category": "Diamond"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?auto=format&fit=crop&w=800&q=72",
+      "alt": "Gold drop earrings",
+      "category": "Gold"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=800&q=72",
+      "alt": "Traditional gold jewellery set",
+      "category": "Gold"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1599459183200-59c7687a0275?auto=format&fit=crop&w=800&q=72",
+      "alt": "Elegant pair of earrings",
+      "span": "lg:row-span-2",
+      "category": "Gemstone"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=72",
+      "alt": "Gold ring with fine detailing",
+      "category": "Gold"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1588444650733-d0767b753fcb?auto=format&fit=crop&w=800&q=72",
+      "alt": "Diamond bracelet on display",
+      "category": "Diamond"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=72",
+      "alt": "Macro shot of a gemstone ring",
+      "category": "Gemstone"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=800&q=72",
+      "alt": "Curated jewellery flatlay",
+      "span": "lg:col-span-2",
+      "category": "Bridal"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=72",
+      "alt": "A selection of fine rings",
+      "category": "Diamond"
+    }
+  ],
+  "occasions": [
+    {
+      "name": "Bridal",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=72"
+    },
+    {
+      "name": "Engagement",
+      "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=700&q=72"
+    },
+    {
+      "name": "Festive",
+      "image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=700&q=72"
+    },
+    {
+      "name": "Gifting",
+      "image": "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?auto=format&fit=crop&w=700&q=72"
+    }
+  ],
+  "process": [
+    {
+      "step": "I",
+      "title": "Consultation",
+      "description": "Share your inspiration, occasion and budget with our designer — in-store or over WhatsApp."
+    },
+    {
+      "step": "II",
+      "title": "Sketch & 3D Render",
+      "description": "We translate your vision into hand sketches and a 3D render for your approval."
+    },
+    {
+      "step": "III",
+      "title": "Handcrafting",
+      "description": "Our master artisans cast, set and finish your piece entirely by hand over a few weeks."
+    },
+    {
+      "step": "IV",
+      "title": "The Reveal",
+      "description": "Your one-of-a-kind heirloom is hallmarked, certified and presented in our boutique."
+    }
+  ],
+  "services": [
+    {
+      "icon": "PencilRuler",
+      "title": "Custom Design",
+      "description": "Dreamt of a piece no one else has? Our designers bring your vision to life, from first sketch to finished heirloom."
+    },
+    {
+      "icon": "Sparkles",
+      "title": "Restoration & Polishing",
+      "description": "Breathe new life into treasured family jewellery with expert cleaning, repair and restoration."
+    },
+    {
+      "icon": "ScrollText",
+      "title": "Valuation & Certification",
+      "description": "Independent valuation and certification for insurance, resale or simple peace of mind."
+    },
+    {
+      "icon": "Recycle",
+      "title": "Old Gold Exchange",
+      "description": "Trade in old gold at fair, transparent rates and redesign it into something you'll love wearing again."
+    }
+  ],
+  "signaturePieces": [
+    {
+      "id": "p1",
+      "name": "Aanya Polki Necklace",
+      "category": "Bridal · Polki",
+      "price": "On request",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=72",
+      "badge": "Signature"
+    },
+    {
+      "id": "p2",
+      "name": "Solitaire Halo Ring",
+      "category": "Diamond · Certified",
+      "price": "₹1,45,000",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=72",
+      "badge": "Bestseller"
+    },
+    {
+      "id": "p3",
+      "name": "Heritage Temple Haar",
+      "category": "Gold · Antique",
+      "price": "On request",
+      "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=72"
+    },
+    {
+      "id": "p4",
+      "name": "Emerald Drop Earrings",
+      "category": "Gemstone · 18K",
+      "price": "₹82,000",
+      "image": "https://images.unsplash.com/photo-1620656798579-1984d9e87df7?auto=format&fit=crop&w=900&q=72",
+      "badge": "New"
+    }
+  ],
+  "stats": [
+    {
+      "value": "30+",
+      "label": "Years of legacy"
+    },
+    {
+      "value": "25,000+",
+      "label": "Families served"
+    },
+    {
+      "value": "5,000+",
+      "label": "Unique designs"
+    },
+    {
+      "value": "100%",
+      "label": "Hallmarked gold"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Ishita & Aryan",
+      "role": "Bridal clients, 2025",
+      "rating": 5,
+      "quote": "We designed my entire bridal set with Aabharan. The team understood exactly what I wanted, and the polki necklace took everyone's breath away. Truly heirloom quality.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=72"
+    },
+    {
+      "name": "Meghana Rao",
+      "role": "Customer since 2014",
+      "rating": 5,
+      "quote": "Three generations of my family buy here. The hallmark, the certificates, the honest pricing — you simply trust them. The craftsmanship is unmatched in the city.",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=72"
+    },
+    {
+      "name": "Karthik Subramanian",
+      "role": "Engagement ring",
+      "rating": 5,
+      "quote": "Chose a certified solitaire for my proposal. They walked me through every detail of the diamond and helped me stay within budget. She said yes — and loved the ring.",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=72"
+    },
+    {
+      "name": "Fatima Sheikh",
+      "role": "Custom design",
+      "rating": 5,
+      "quote": "I had my grandmother's old gold redesigned into modern earrings and a pendant. The restoration and design work was flawless. It felt like keeping her close.",
+      "avatar": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=72"
+    }
+  ]
+}
